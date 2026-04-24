@@ -1,0 +1,105 @@
+CATALOGUE DES FORMATIONS INDUSTRIELLES - GUARD INDUSTRIE
+
+1. FORMATION SECURITE INDUSTRIELLE
+Durée : 2 jours
+Public : Tous les employés (obligatoire)
+Objectifs :
+- Connaître les règles de sécurité de l'entreprise
+- Utiliser correctement les équipements de protection individuelle
+- Réagir en cas d'accident ou d'incendie
+- Appliquer les gestes de premiers secours
+Contenu :
+- Règles générales de sécurité
+- Équipements de protection : casque, gilet, chaussures, gants, lunettes
+- Procédures d'évacuation et exercices incendie
+- Gestes et postures au travail
+- Conduite à tenir en cas d'accident
+Prérequis : Aucun
+Évaluation : QCM + exercice pratique
+Certification : Attestation interne obligatoire
+
+2. FORMATION MACHINES CNC
+Durée : 3 jours
+Public : Techniciens et opérateurs
+Objectifs :
+- Maîtriser la programmation de base des machines CNC
+- Effectuer la maintenance préventive de premier niveau
+- Lire et interpréter les plans techniques
+Contenu :
+- Introduction à la programmation CNC
+- Réglages et paramétrage des machines
+- Lecture de plans et tolérances
+- Maintenance préventive et corrective de base
+- Contrôle qualité des pièces produites
+Prérequis : Formation Sécurité validée
+Évaluation : Exercice pratique sur machine
+Certification : Attestation interne
+
+3. FORMATION MANAGEMENT D'EQUIPE
+Durée : 5 jours
+Public : Managers et chefs d'équipe
+Objectifs :
+- Gérer et motiver une équipe de production
+- Planifier et organiser le travail
+- Gérer les conflits et situations difficiles
+Contenu :
+- Styles de management et leadership
+- Communication et motivation d'équipe
+- Gestion des conflits et médiation
+- Planification et organisation du travail
+- Reporting et indicateurs de performance
+- Lean Management et amélioration continue
+Prérequis : 6 mois d'ancienneté minimum
+Évaluation : Mise en situation + rapport écrit
+Certification : Attestation interne
+
+4. FORMATION QUALITE ISO 9001
+Durée : 2 jours
+Public : Ingénieurs qualité et responsables production
+Objectifs :
+- Comprendre et appliquer les normes ISO 9001
+- Réaliser des audits internes
+- Gérer les non-conformités
+Contenu :
+- Principes de la norme ISO 9001
+- Audit interne : méthodes et outils
+- Gestion des non-conformités et actions correctives
+- Amélioration continue et indicateurs qualité
+- Documentation et traçabilité
+Prérequis : Formation Sécurité validée
+Évaluation : QCM + étude de cas
+Certification : Attestation interne
+
+5. FORMATION INFORMATIQUE ET OUTILS
+Durée : 1 jour
+Public : Tous les employés de bureau
+Objectifs :
+- Maîtriser les outils informatiques de l'entreprise
+- Utiliser l'ERP correctement
+- Respecter la charte informatique
+Contenu :
+- Présentation de l'ERP entreprise
+- Messagerie professionnelle et bonnes pratiques
+- Outils de reporting et tableaux de bord
+- Sécurité informatique et mots de passe
+- Charte informatique et règles d'utilisation
+Prérequis : Notions de base en informatique
+Évaluation : QCM
+Certification : Attestation interne
+
+6. FORMATION GESTION DE PROJET INDUSTRIEL
+Durée : 3 jours
+Public : Ingénieurs et managers
+Objectifs :
+- Maîtriser les méthodes de gestion de projet
+- Planifier et suivre un projet industriel
+- Gérer les risques et le budget
+Contenu :
+- Méthodes de gestion de projet (Agile, Lean)
+- Planification et diagramme de Gantt
+- Gestion des risques et plan de contingence
+- Suivi budgétaire et reporting
+- Outils de gestion de projet
+Prérequis : Formation Sécurité validée
+Évaluation : Étude de cas pratique
+Certification : Attestation interne

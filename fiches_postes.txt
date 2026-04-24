@@ -1,0 +1,151 @@
+FICHES DE POSTES - GUARD INDUSTRIE
+
+FICHE DE POSTE : TECHNICIEN / OPERATEUR
+
+Intitulé du poste : Technicien de production
+Service : Production
+Supérieur direct : Chef d'équipe / Responsable production
+Niveau : Bac Pro / BTS
+
+Missions principales :
+- Conduire et surveiller les machines de production
+- Réaliser les réglages et ajustements nécessaires
+- Contrôler la qualité des pièces produites
+- Effectuer la maintenance préventive de premier niveau
+- Respecter les consignes de sécurité et qualité
+- Renseigner les documents de production
+
+Compétences requises :
+- Maîtrise des machines CNC et outils de production
+- Lecture de plans techniques
+- Connaissance des normes qualité
+- Rigueur et précision
+- Esprit d'équipe
+
+Formations obligatoires :
+- Formation Sécurité industrielle (2 jours) - Semaine 1
+- Formation Machines CNC (3 jours) - Semaine 3
+- Formation Informatique (1 jour) - Semaine 2
+
+Équipements fournis :
+- Tenue de travail complète
+- Casque de protection
+- Chaussures de sécurité
+- Gants et lunettes de protection
+- Badge d'accès
+
+Période d'essai : 3 mois
+
+---
+
+FICHE DE POSTE : INGENIEUR
+
+Intitulé du poste : Ingénieur de production / qualité
+Service : Production / Qualité
+Supérieur direct : Responsable technique / Directeur de production
+Niveau : Bac+5 / École d'ingénieurs
+
+Missions principales :
+- Concevoir et améliorer les procédés de fabrication
+- Assurer le suivi qualité et la conformité ISO
+- Résoudre les problèmes techniques complexes
+- Gérer et suivre les projets d'amélioration
+- Former et accompagner les techniciens
+- Analyser les données de production
+
+Compétences requises :
+- Maîtrise des outils de conception et simulation
+- Connaissance des normes ISO 9001
+- Gestion de projet industriel
+- Analyse et résolution de problèmes
+- Leadership et communication
+
+Formations obligatoires :
+- Formation Sécurité industrielle (2 jours) - Semaine 1
+- Formation Qualité ISO 9001 (2 jours) - Semaine 2
+- Formation Gestion de projet (3 jours) - Semaine 3
+- Formation Informatique (1 jour) - Semaine 2
+
+Équipements fournis :
+- Ordinateur portable
+- Accès complet ERP et outils de conception
+- Badge d'accès tous secteurs
+- Téléphone professionnel
+
+Période d'essai : 6 mois
+
+---
+
+FICHE DE POSTE : MANAGER / CHEF D'EQUIPE
+
+Intitulé du poste : Chef d'équipe / Manager de production
+Service : Production
+Supérieur direct : Directeur de production
+Niveau : Bac+3 minimum
+
+Missions principales :
+- Manager et animer une équipe de 5 à 15 personnes
+- Planifier et organiser la production
+- Assurer le respect des objectifs qualité et délais
+- Gérer les situations difficiles et conflits
+- Réaliser les entretiens annuels d'évaluation
+- Reporting régulier à la direction
+
+Compétences requises :
+- Leadership et management d'équipe
+- Organisation et planification
+- Communication et pédagogie
+- Gestion des conflits
+- Connaissance des outils de production
+
+Formations obligatoires :
+- Formation Sécurité industrielle (2 jours) - Semaine 1
+- Formation Management d'équipe (5 jours) - Semaine 2-3
+- Formation Gestion de projet (3 jours) - Semaine 4
+- Formation Informatique (1 jour) - Semaine 2
+
+Équipements fournis :
+- Ordinateur et téléphone professionnels
+- Accès complet ERP et outils de reporting
+- Badge d'accès tous secteurs
+- Voiture de service (selon poste)
+
+Période d'essai : 6 mois
+
+---
+
+FICHE DE POSTE : INFORMATICIEN
+
+Intitulé du poste : Technicien / Ingénieur informatique
+Service : Informatique
+Supérieur direct : Responsable IT / DSI
+Niveau : Bac+2 à Bac+5
+
+Missions principales :
+- Maintenir et administrer les systèmes informatiques
+- Assurer le support technique aux utilisateurs
+- Gérer la sécurité informatique
+- Administrer l'ERP et les applications métier
+- Gérer les réseaux et infrastructures
+- Former les utilisateurs aux outils
+
+Compétences requises :
+- Maîtrise des systèmes Windows et Linux
+- Administration réseaux et serveurs
+- Cybersécurité et protection des données
+- Support utilisateurs et pédagogie
+- Connaissance des ERP industriels
+
+Formations obligatoires :
+- Formation Sécurité industrielle (2 jours) - Semaine 1
+- Formation Informatique et outils (1 jour) - Semaine 1
+- Formation spécifique ERP (2 jours) - Semaine 2
+
+Équipements fournis :
+- Ordinateur haute performance
+- Accès administrateur tous systèmes
+- Badge d'accès tous secteurs
+- Téléphone professionnel
+- Accès datacenter
+
+Période d'essai : 3 mois
