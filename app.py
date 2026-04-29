@@ -146,11 +146,69 @@ with st.sidebar:
 
     date_debut = st.date_input("Date d'embauche")
 
-    cv_text = st.text_area(
-        "Collez votre CV (optionnel)",
-        placeholder="Experiences, competences...",
-        height=120
-    )
+    # ─── CV IMPORT ───────────────────────────
+    st.markdown("**CV (optionnel)**")
+
+    cv_option = st.radio("Format du CV", [
+        "Coller le texte",
+        "Importer un fichier (PDF/Image)"
+    ], horizontal=True)
+
+    cv_text = ""
+
+    if cv_option == "Coller le texte":
+        cv_text = st.text_area(
+            "Collez votre CV ici",
+            placeholder="Experiences, competences...",
+            height=120
+        )
+    else:
+        cv_file = st.file_uploader(
+            "Importer votre CV",
+            type=["pdf", "png", "jpg", "jpeg"]
+        )
+        if cv_file is not None:
+            if cv_file.type == "application/pdf":
+                try:
+                    import pypdf
+                    import io
+                    pdf_reader = pypdf.PdfReader(
+                        io.BytesIO(cv_file.read())
+                    )
+                    cv_text = ""
+                    for page in pdf_reader.pages:
+                        cv_text += page.extract_text()
+                    st.success(
+                        f"PDF lu ! {len(cv_text)} caracteres extraits."
+                    )
+                except Exception as e:
+                    st.error(f"Erreur lecture PDF : {e}")
+
+            elif cv_file.type in [
+                "image/png", "image/jpeg", "image/jpg"
+            ]:
+                try:
+                    import pytesseract
+                    from PIL import Image
+                    import io
+                    pytesseract.pytesseract.tesseract_cmd = (
+                        r"C:\Program Files\Tesseract-OCR\tesseract.exe"
+                    )
+                    image = Image.open(io.BytesIO(cv_file.read()))
+                    st.image(image, caption="CV importe", width=250)
+                    cv_text = pytesseract.image_to_string(
+                        image, lang="fra"
+                    )
+                    st.success(
+                        f"Image lue ! {len(cv_text)} caracteres extraits."
+                    )
+                except Exception as e:
+                    st.warning(
+                        "Pour lire les images installez : "
+                        "pip install pytesseract Pillow "
+                        "et Tesseract OCR sur votre PC"
+                    )
+    # ─── FIN CV IMPORT ───────────────────────
 
     st.divider()
 
@@ -199,7 +257,6 @@ with st.sidebar:
             </p>
         </div>
         """, unsafe_allow_html=True)
-
 # ─────────────────────────────────────────
 # 6. Tabs
 # ─────────────────────────────────────────

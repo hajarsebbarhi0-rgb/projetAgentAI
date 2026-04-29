@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+.venv/
+*.pyc
+onboarding_db/
+
+# React
+onboarding-frontend/node_modules/
+onboarding-frontend/build/
+
+# Divers
+.env
+*.log

@@ -56,40 +56,30 @@ print(f"✅ {len(tous_les_tools)} tools chargés !")
 # ─────────────────────────────────────────
 def ask_agent(question: str, chat_history: list = []) -> str:
     try:
-        # Système prompt
         messages = [
             {
                 "role": "system",
                 "content": """Tu es un assistant RH de Guard Industrie.
                 Tu aides les nouveaux employes dans leur integration.
                 
-                IMPORTANT : Quand tu utilises un tool, tu dois toujours
-                passer les arguments comme une chaine de texte simple,
-                jamais comme un dictionnaire.
-                
-                Par exemple pour welcome_message_tool :
-                - CORRECT : "Nom: Ahmed, Poste: Technicien, Date: 2026-01-01"
-                - INCORRECT : {"nom": "Ahmed", "poste": "Technicien"}
-                
-                Pour smart_planning_tool :
-                - CORRECT : "Nom: Ahmed, Poste: Technicien, Date debut: 2026-01-01"
-                - INCORRECT : {"nom": "Ahmed"}
-                
-                Reponds toujours en francais, sois chaleureux et professionnel."""
+                TRES IMPORTANT :
+                - Reponds DIRECTEMENT sans expliquer ce que tu fais
+                - Ne dis JAMAIS "j'utilise le tool X" ou "j'appelle la fonction Y"
+                - Ne montre JAMAIS tes parametres ou ton raisonnement interne
+                - Donne UNIQUEMENT la reponse finale a l'employe
+                - Reponds toujours en francais
+                - Sois chaleureux et professionnel
+                """
             }
         ]
 
-        # Historique
         for msg in chat_history:
             messages.append(msg)
 
-        # Question
         messages.append({"role": "user", "content": question})
 
-        # Appel LLM
         response = llm_with_tools.invoke(messages)
 
-        # Si tool appelé
         if response.tool_calls:
             tool_call = response.tool_calls[0]
             tool_name = tool_call["name"]
@@ -97,14 +87,11 @@ def ask_agent(question: str, chat_history: list = []) -> str:
 
             print(f"🔧 Tool : {tool_name} | Args : {tool_args}")
 
-            # Convertir les args en string si c'est un dict
             if tool_name in tools_dict:
                 if isinstance(tool_args, dict):
-                    # Convertir dict en string propre
                     args_str = ", ".join(
                         f"{k}: {v}" for k, v in tool_args.items()
                     )
-                    # Trouver le bon paramètre du tool
                     tool_func = tools_dict[tool_name]
                     first_param = list(
                         tool_func.args_schema.schema()
@@ -118,12 +105,19 @@ def ask_agent(question: str, chat_history: list = []) -> str:
             else:
                 tool_result = "Tool non trouve"
 
-            # Renvoyer résultat au LLM
+            # Demander au LLM de reformuler proprement
             messages.append(response)
             messages.append({
                 "role": "tool",
                 "content": str(tool_result),
                 "tool_call_id": response.tool_calls[0]["id"]
+            })
+            messages.append({
+                "role": "user",
+                "content": """Presente ce resultat directement a l'employe 
+                de maniere claire et professionnelle.
+                NE mentionne PAS les tools, fonctions ou parametres utilises.
+                Donne UNIQUEMENT le contenu final."""
             })
 
             final_response = llm_with_tools.invoke(messages)
